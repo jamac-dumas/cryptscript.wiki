@@ -6,7 +6,7 @@
     1. Best Practices
     1. File Explination
 
-1. Script-Coin
+1. [Script-Coin](https://github.com/James-Dumas/cryptscript/wiki/Script-Coin)
     1. Commands
     1. White Paper
     1. User Guide
