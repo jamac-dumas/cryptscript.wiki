@@ -1,0 +1,1 @@
+Technical White Paper for Script-Coin
