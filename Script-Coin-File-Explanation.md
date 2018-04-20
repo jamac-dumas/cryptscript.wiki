@@ -1,0 +1,1 @@
+File Explanation for Script-Coin
