@@ -1,4 +1,4 @@
-1. Home
+1. [Home](https://github.com/James-Dumas/cryptscript/wiki)
 
 1. CryptScript
     1. Syntax
