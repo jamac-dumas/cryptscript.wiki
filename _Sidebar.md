@@ -3,7 +3,7 @@
 1. [CryptScript](https://github.com/James-Dumas/cryptscript/wiki/CryptScript)
     1. [Syntax]()
     1. [Examples]()
-    1. [Best Practices]()
+    1. [Best Practices](https://github.com/James-Dumas/cryptscript/wiki/CryptScript-Best-Practices)
     1. [File Explanation](https://github.com/James-Dumas/cryptscript/wiki/CryptScript-File-Explanation)
 
 1. [Script-Coin](https://github.com/James-Dumas/cryptscript/wiki/Script-Coin)
