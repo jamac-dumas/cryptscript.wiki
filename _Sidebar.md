@@ -1,6 +1,6 @@
 1. [Home](https://github.com/James-Dumas/cryptscript/wiki)
 
-1. CryptScript
+1. [CryptScript](https://github.com/James-Dumas/cryptscript/wiki/CryptScript)
     1. Syntax
     1. Examples
     1. Best Practices
