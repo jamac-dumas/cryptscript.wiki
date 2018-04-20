@@ -13,5 +13,3 @@
     1. File Explination
 
 1. [Known Issues/ToDo](https://github.com/James-Dumas/cryptscript/wiki/Known-Issues-ToDo)
-    1. CryptScript
-    1. Script-Coin
