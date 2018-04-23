@@ -22,7 +22,7 @@ Parses raw string input into Tokens.
 
 #### `Tokenize(string)`
 
-Converts the given string into a list of Cryptscript Tokens.
+Converts the given string into a list of Tokens.
 
 ## Line
 
