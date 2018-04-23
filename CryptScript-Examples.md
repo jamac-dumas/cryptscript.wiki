@@ -1,6 +1,6 @@
 Beginner and Advanced Examples
 
 1. Beginner
-   1. Hello World
-   1. FizzBuzz
-   1. Fibonacci Numbers
+   1. [Hello World](https://github.com/James-Dumas/cryptscript/wiki/Beginner-Examples---Hello-World)
+   1. [FizzBuzz]
+   1. [Fibonacci Numbers]
