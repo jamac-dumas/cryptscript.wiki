@@ -1,5 +1,1 @@
-Syntax for CryptScript
-
-| Token | Use |
-| --- | --- |
-| `` |  |
+# CryptScript language features and syntax
