@@ -5,14 +5,11 @@
 ```
 a = 1
 b = 1
-c = 1
-write(1)
-as long as c < 100 do
+as long as a < 100 do
+    write(a)
     c = a + b
     a = b
     b = c
-
-    write(a)
 concur
 ```
 
