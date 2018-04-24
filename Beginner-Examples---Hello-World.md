@@ -1,1 +1,5 @@
-Hello World in CryptScript
+## Hello World in CryptScript
+
+```
+write("Hello World!")
+```
