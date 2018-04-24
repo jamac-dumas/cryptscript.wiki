@@ -81,7 +81,7 @@ A list of unordered key-value pairs. Keys must be immutable and cannot have two 
 
 **Example:**
 ```
->>> coolnessLevels = { "LvInSaNevL": 34, "Anti-Antidote": Zilch, "James": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" }
+>>> coolnessLevels = { "LvInSaNevL": 34, "Anti-Antidote": Zilch, "James": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" }
 >>> coolnessLevels["LvInSaNevL"]
 34
 ```
