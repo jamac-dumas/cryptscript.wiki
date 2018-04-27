@@ -1,5 +1,6 @@
 CryptScript Known Issues/ToDo
 =============================
+1. negative numbers sometimes don't parse correctly
 1. add `if however` token
 1. add error throwing and catching
 1. add more built-ins
