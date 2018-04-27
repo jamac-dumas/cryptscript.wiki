@@ -1,4 +1,4 @@
-## Hello World in CryptScript
+## Hello World
 
 ```
 write("Hello World!")
