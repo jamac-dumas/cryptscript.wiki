@@ -4,7 +4,7 @@
 
 ### Number
 
-All numbers in CryptScript are of this type. Numbers that are divisible by one (i.e. integers) are represented with no decimal point.
+All numbers in CryptScript are of this type.  Whole numbers are represented with no decimal point.
 
 **Example:**
 ```
@@ -98,6 +98,38 @@ A Routine is a section of reusable code that can take arguments and return value
 >>> increment(5)
 6
 ```
+
+## Operators
+
+CryptScript has 6 basic mathematical operators and 9 basic boolean operators
+
+### Mathematical Operators
+
+| Character | Operation |
+| - | - |
+| + | Addition |
+| - | Subtraction |
+| * | Multiplication |
+| / | Division |
+| % | Modulo |
+| ^ | Exponentiation |
+
+### Boolean Operators
+
+Some boolean operators can be written multiple ways
+
+| Representation | Operation |
+| - | - |
+| not, ! | NOT |
+| and, && | AND |
+| or, \|\| | OR |
+| xor, \|> | XOR |
+| == | Equality |
+| != | Inequality |
+| > | Greater than |
+| < | Less than |
+| >= | Greater than or equal to |
+| <= | Less than or equal to |
 
 ## Syntax
 
