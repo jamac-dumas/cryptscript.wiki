@@ -1,4 +1,4 @@
-## Fibonacci Numbers up to 100 in CryptScript
+## Fibonacci Numbers up to 100
 
 ### With a loop
 
