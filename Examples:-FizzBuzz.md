@@ -1,4 +1,4 @@
-## FizzBuzz in CryptScript
+## FizzBuzz
 
 ```
 through i, 100 do
