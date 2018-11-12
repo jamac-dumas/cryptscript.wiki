@@ -1,6 +1,6 @@
 File Explanation for Script-Coin
 
-Scripts - `/script-coin/scripts/`
+## Scripts - `/script-coin/scripts/`
 ========
 1. `Blockchain.cs` - Controls the block chain aspect of the coin; so connecting to other nodes, sending and receiving data, difficulty ramping, and reward value. 
 
@@ -17,7 +17,7 @@ Scripts - `/script-coin/scripts/`
 7. `WalletGen.cs` - Generates a new random private/public key-pair for the user. 
 
 
-Documents - `/script-coin/documents/`
+## Documents - `/script-coin/documents/`
 =========
 1. `KnownNodes.txt` - Contains a list of all active nodes known to the system, excluding hard coded seed nodes.
 
